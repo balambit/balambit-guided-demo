@@ -97,11 +97,28 @@ button {
   background: rgba(19, 200, 242, 0.16);
 }
 
+.hook-section {
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+  animation: bubbleIn 300ms ease-out;
+}
+
+.hook-section h2 {
+  font-size: 18px;
+  margin: 0;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
 .chat-layout {
   position: relative;
   z-index: 1;
   width: min(1420px, 100%);
-  height: calc(100vh - 36px);
+  height: calc(100vh - 120px);
   margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(560px, 1fr) 392px;
@@ -769,8 +786,32 @@ button {
   line-height: 1.35;
 }
 
+.business-impact-msg {
+  margin: 24px auto 0;
+  max-width: 420px;
+  text-align: left;
+  background: rgba(55, 200, 113, 0.08);
+  padding: 16px 24px;
+  border-radius: 18px;
+  border: 1px solid rgba(55, 200, 113, 0.25);
+}
+
+.business-impact-msg p {
+  margin: 8px 0;
+  color: var(--navy);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.action-group {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
 .primary-cta {
-  margin-top: 24px;
   min-width: 270px;
   padding: 17px 28px;
   border-radius: 18px;
@@ -779,6 +820,39 @@ button {
   font-size: 16px;
   font-weight: 800;
   box-shadow: 0 16px 34px rgba(19, 200, 242, 0.24);
+}
+
+.secondary-cta {
+  background: transparent;
+  color: var(--text-soft);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px;
+  transition: color 200ms ease;
+}
+
+.secondary-cta:hover {
+  color: var(--navy);
+  text-decoration: underline;
+}
+
+.secondary-cta.is-muted {
+  font-size: 12px;
+  opacity: 0.55;
+  margin-top: -4px;
+}
+
+.cta-urgency {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.fade-in {
+  animation: bubbleIn 700ms ease-out backwards;
 }
 
 @keyframes bubbleIn {
@@ -794,6 +868,7 @@ button {
 }
 
 @media (max-width: 1180px) {
+
   html,
   body {
     overflow: auto;
